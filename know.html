@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Vision OCR Powered</title>
+<meta name="description" content="Explore Vision OCR Powered and its updated Inkline app. Extract English text from scanned documents, correct OCR errors and review writing patterns.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html"><img src="mark.svg" width="40" height="40" alt="">Vision</a>
+<span class="subtitle">OCR Powered</span><nav><a href="index.html">Overview →</a></nav></header>
+<main class="about">
+<h1>Vision OCR Powered<span>.</span></h1>
+<p>Vision started as an experiment in reading scanned documents. The updated app, Inkline, lets you check extracted text before analyzing how closely each passage resembles AI-generated writing.</p>
+<a class="primary" href="https://huggingface.co/spaces/harsh2325/Vision-OCR_Powered" target="_blank" rel="noopener noreferrer">Visit Project <span aria-hidden="true"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 14 14 2M3 2h11v11"/></svg></span></a>
+<h2>Using Inkline</h2>
+<p>Paste at least 80 words of English prose or upload a PDF, image or UTF-8 text file. Files can be up to 15 MB and PDFs can contain up to 12 pages. Choose <strong>Try sample</strong> to explore without uploading a document.</p>
+<p>Check the extracted text for errors, choose <strong>Analyze text</strong>, then expand a passage to see the writing behind its score.</p>
+<h2>How the analysis works</h2>
+<p>PDFium reads selectable text from PDFs. Tesseract handles images and pages with little selectable text. Desklib v1.01 scores up to 12 passages, and Inkline weights each score by the passage’s token count.</p>
+<aside>A high score cannot prove who wrote a passage. Review the writing in context and avoid uploading sensitive documents to the public Space.</aside>
+<h2>Contributors</h2>
+<div class="people"><a href="https://www.linkedin.com/in/prakhar-mishra-53b079228/" target="_blank" rel="noopener noreferrer">Prakhar Mishra <span><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 14 14 2M3 2h11v11"/></svg></span></a>
+<a href="https://www.linkedin.com/in/darvish24/" target="_blank" rel="noopener noreferrer">Darvish <span><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 14 14 2M3 2h11v11"/></svg></span></a>
+<a href="https://www.linkedin.com/in/harshag2325/" target="_blank" rel="noopener noreferrer">Harsh Agrawal <span><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 14 14 2M3 2h11v11"/></svg></span></a></div>
+<h2>Development</h2>
+<p>The original Flask prototype paired EasyOCR with BART. The updated Gradio app runs on Hugging Face Spaces and uses Tesseract, PDFium and a DeBERTa-based classifier.</p>
+<div class="repos">
+<a href="https://github.com/harshag2325/Vision-OCR-Powered" target="_blank" rel="noopener noreferrer">Original repository <span><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 14 14 2M3 2h11v11"/></svg></span></a>
+<a href="https://github.com/harshag2325/Vision_OCR_Powered" target="_blank" rel="noopener noreferrer">Updated repository <span><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 14 14 2M3 2h11v11"/></svg></span></a>
+</div>
+<div class="schools"><img src="img/socs.jpg" alt="School of Computer Science"><img src="img/logo.jpg" alt="UPES"></div>
+<footer><a href="https://harshag2325.github.io/Port2/Home.html">Portfolio</a><a href="https://www.linkedin.com/in/harshag2325/">LinkedIn</a><a href="mailto:harshagrawal2325@gmail.com">Email</a><a href="https://github.com/harshag2325">GitHub</a></footer>
+
+</main>
+</body></html>

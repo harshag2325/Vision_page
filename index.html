@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overview · Vision OCR Powered</title>
+<meta name="description" content="Explore Vision OCR Powered and its updated Inkline app. Extract English text from scanned documents, correct OCR errors and review writing patterns.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html"><img src="mark.svg" width="40" height="40" alt="">Vision</a>
+<span class="subtitle">OCR Powered</span><nav><a href="know.html">About<span> the project</span> →</a></nav></header>
+<main class="home">
+<section class="intro">
+<small>Vision OCR Powered</small>
+<h1>From scan to editable text<span>.</span></h1>
+<p>Inkline extracts English text from images and PDFs. Correct scanning errors, then review writing patterns one passage at a time.</p>
+<a class="primary" href="https://huggingface.co/spaces/harsh2325/Vision-OCR_Powered" target="_blank" rel="noopener noreferrer">Visit Project <span aria-hidden="true"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 14 14 2M3 2h11v11"/></svg></span></a>
+<a class="more" href="know.html">How it works →</a>
+</section>
+<section class="demo" aria-label="Interactive example">
+<div class="toolbar"><strong>Sample document</strong><div role="group" aria-label="Preview mode">
+<button type="button" aria-pressed="true" id="scan">Scan</button>
+<button type="button" aria-pressed="false" id="edit">Text</button>
+</div></div>
+<div class="paper">
+<div class="sheet"><div class="sheethead">FIELD NOTES <span>01</span></div>
+<h2>The postcard</h2>
+<p>I took the long way to the library on Saturday because the road beside the canal was closed. A man in a yellow raincoat was selling old postcards by the station. </p><p>One showed the exact corner where my grandmother used to live, back when the pharmacy was still a bakery. I bought it for the picture, but on the bus home I noticed a sentence on the back. </p><p>Someone had written, in tiny blue letters, that the pears would be ready by Thursday. There was no address or stamp. I keep wondering whether the message ever reached anyone.</p>
+<div class="beam" aria-hidden="true"></div></div>
+<textarea hidden spellcheck="false" aria-label="Edit sample text">I took the long way to the library on Saturday because the road beside the canal was closed. A man in a yellow raincoat was selling old postcards by the station. One showed the exact corner where my grandmother used to live, back when the pharmacy was still a bakery. I bought it for the picture, but on the bus home I noticed a sentence on the back. Someone had written, in tiny blue letters, that the pears would be ready by Thursday. There was no address or stamp. I keep wondering whether the message ever reached anyone.</textarea>
+</div>
+<div class="caption"><span id="hint">Select Text to edit this example.</span><button id="reset" hidden>Reset sample</button></div>
+</section>
+</main>
+<script src="preview.js"></script>
+</body></html>
